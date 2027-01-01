@@ -1,0 +1,30 @@
+#include <stdio.h>
+int sumOfSeries(int n);
+
+int main() 
+{
+    int n, total;
+
+    printf("Enter a positive integer (n): ");
+    scanf("%d", &n);
+
+    if (n <= 0) 
+    {
+        printf("Please enter a positive integer greater than 0.\n");
+    } 
+    else 
+    {
+        total = sumOfSeries(n);
+        printf("Sum of series upto %d = %d\n",n,total);
+    }
+    return 0;
+}
+int sumOfSeries(int n)
+{
+    if (n == 1)
+    {
+        return 1;
+    }
+
+    return n+sumOfSeries(n - 1);
+}
