@@ -1,0 +1,42 @@
+#include <stdio.h>
+
+int max(int a, int b, int c);
+int min(int a, int b, int c);
+
+int main() {
+    int num1, num2, num3;
+    int maximum, minimum; 
+
+    printf("Enter 3 numbers:\n");
+    scanf("%d%d%d", &num1, &num2, &num3);
+
+    maximum = max(num1, num2, num3);
+    minimum = min(num1, num2, num3);
+
+    printf("The maximum number: %d\n", maximum);
+    printf("The minimum number: %d\n", minimum);
+
+    return 0;
+}
+
+int max(int a, int b, int c) {
+    int maxval = a;
+    if (b > maxval) {
+        maxval = b;
+    }
+    if (c > maxval) {
+        maxval = c;
+    }
+    return maxval; 
+}
+
+int min(int a, int b, int c) {
+    int minval = a;
+    if (b < minval) {
+        minval = b;
+    }
+    if (c < minval) {
+        minval = c;
+    }
+    return minval; 
+}
