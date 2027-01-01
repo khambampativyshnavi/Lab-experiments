@@ -1,0 +1,16 @@
+#include<stdio.h>
+int main(void)
+{
+    int arr[]={3,5,7,1,9};
+    int n =sizeof(arr)/sizeof(arr[0]);
+    int minval=arr[0];
+    int maxval=arr[0];
+    for(int i=1;i<n;i++)
+        {
+            if(arr[i]<minval)
+                minval=arr[i];
+            if(arr[i]>maxval)
+                maxval=arr[i];
+        }
+    printf("Min=%d,Max=%d\n",minval,maxval);
+}
