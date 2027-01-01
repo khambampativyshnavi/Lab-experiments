@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main()
+{
+    int i,n,fact=1;
+    printf("Enter a value:\n");
+    scanf("%d",&n);
+    printf("The factorial if %d is",n);
+    for(i=1;i<=n;i++)
+        {
+            fact=i*fact;
+        }
+    printf(" %d",fact);
+}
